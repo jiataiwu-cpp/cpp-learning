@@ -1,0 +1,19 @@
+# C++ 编译产物
+day01/main
+day01/input
+day02/main
+day02/input
+*.o
+
+# CMake 构建目录
+build/
+
+# Day 2 编译产物
+day02/Test_1
+day02/Test_2
+day02/Test_3
+day02/day02
+day02/day02test
+day02/dowhile
+day02/switch
+day02/yinyongchuandi
