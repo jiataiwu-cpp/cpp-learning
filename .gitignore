@@ -17,3 +17,12 @@ day02/day02test
 day02/dowhile
 day02/switch
 day02/yinyongchuandi
+# Compiled executables
+day03/array_test
+day03/pointer_array
+day03/pointer_test
+day03/string_test
+day04/dynamic_array
+day04/new_test
+	
+
